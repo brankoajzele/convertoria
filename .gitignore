@@ -1,0 +1,13 @@
+/vendor/
+/var/
+/.env
+/.env.local
+/.env.local.php
+/.env.*.local
+/.phpunit.result.cache
+/coverage/
+/storage/
+/.idea/
+/docker/postgres/data/
+/docker/rabbitmq/data/
+/scaffold/

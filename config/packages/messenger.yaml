@@ -1,0 +1,21 @@
+framework:
+    messenger:
+        transports:
+            async:
+                dsn: '%env(MESSENGER_TRANSPORT_DSN)%'
+                options:
+                    auto_setup: true
+                    exchange:
+                        name: conversion_jobs
+                        type: direct
+                    queues:
+                        conversion_jobs: ~
+
+        routing:
+            App\Message\ProcessConversionJobMessage: async
+
+when@test:
+    framework:
+        messenger:
+            transports:
+                async: 'in-memory://'
